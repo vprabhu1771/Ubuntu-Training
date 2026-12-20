@@ -1,3 +1,11 @@
+##  How to Install Desktop on Ubuntu Server 24 
+```
+https://www.youtube.com/watch?v=DHm432SLAqg
+```
+
+```
+https://www.configserverfirewall.com/ubuntu-linux/install-desktop-ubuntu-server-24/
+```
 
 ```bash
 sudo apt update
